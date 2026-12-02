@@ -1,6 +1,6 @@
 # Go Network Tools
 
-Small TCP networking tools in Go that I built while working through Chapter 2 of *Black Hat Go* (Steele, Patten and Kottmann, No Starch Press). Each step makes the port scanner a little better, from a sequential scan to a bounded worker pool.
+Small TCP networking tools in Go that I built while working through Chapter 2 of *Black Hat Go* Book, which was written by (Steele, Patten and Kottmann, No Starch Press). Each step makes the port scanner a little better, from a sequential scan to a bounded worker pool.
 
 | Tool | What it does |
 | --- | --- |
